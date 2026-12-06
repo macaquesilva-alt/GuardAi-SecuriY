@@ -1,0 +1,132 @@
+# 🛡️ GuardAI Security – Fundamentos de Segurança da Informação
+
+## 1. Introdução
+
+A Segurança da Informação tem como objetivo proteger dados, sistemas, aplicações e infraestruturas contra acessos não autorizados, alterações indevidas, interrupções e vazamentos.
+
+O GuardAI Security deverá utilizar estes fundamentos para orientar suas análises e recomendações.
+
+## 2. Tríade CIA
+
+A tríade CIA representa três princípios fundamentais:
+
+### Confidencialidade
+Garantir que somente pessoas autorizadas tenham acesso às informações.
+
+Exemplos de proteção:
+- Controle de acesso.
+- Criptografia.
+- Autenticação multifator.
+
+### Integridade
+Garantir que os dados permaneçam corretos e não sejam modificados indevidamente.
+
+Exemplos:
+- Hashes criptográficos.
+- Assinaturas digitais.
+- Controle de alterações.
+
+### Disponibilidade
+Garantir que sistemas e informações estejam acessíveis quando necessário.
+
+Exemplos:
+- Backups.
+- Redundância.
+- Monitoramento de infraestrutura.
+- Plano de recuperação.
+
+## 3. Vulnerabilidade, ameaça e risco
+
+### Vulnerabilidade
+É uma fraqueza em um sistema, aplicação ou processo que pode ser explorada.
+
+Exemplo: aplicação que utiliza consultas SQL sem parametrização.
+
+### Ameaça
+É uma circunstância ou agente capaz de explorar uma vulnerabilidade e causar danos.
+
+Exemplo: tentativa de exploração de uma aplicação exposta.
+
+### Risco
+Representa a possibilidade de uma ameaça explorar uma vulnerabilidade e causar impacto.
+
+O risco deve considerar:
+- Probabilidade.
+- Impacto.
+- Exposição do ativo.
+- Controles existentes.
+
+## 4. Classificação de severidade
+
+O GuardAI deverá utilizar quatro categorias:
+
+- CRÍTICO: possibilidade de comprometimento grave.
+- ALTO: impacto significativo na segurança.
+- MÉDIO: risco relevante, mas com impacto limitado.
+- BAIXO: impacto reduzido.
+
+A classificação deverá considerar evidências e contexto, evitando conclusões sem fundamento.
+
+## 5. Principais categorias de vulnerabilidades
+
+### SQL Injection
+Falha que permite interferência indevida nas consultas SQL devido ao tratamento inadequado de entradas.
+
+Prevenção:
+- Consultas parametrizadas.
+- Validação de entradas.
+- Princípio do menor privilégio.
+
+### Cross-Site Scripting (XSS)
+Falha que permite a execução de conteúdo JavaScript não confiável no navegador de usuários.
+
+Prevenção:
+- Codificação contextual de saída.
+- Sanitização adequada.
+- Content Security Policy.
+
+### Falhas de autenticação
+Problemas relacionados à identificação e validação de usuários.
+
+Prevenção:
+- MFA.
+- Senhas fortes.
+- Proteção contra tentativas automatizadas.
+- Gerenciamento seguro de sessões.
+
+### Configuração insegura
+Configurações inadequadas em aplicações, servidores ou serviços.
+
+Prevenção:
+- Hardening.
+- Atualizações.
+- Desativação de serviços desnecessários.
+- Revisões periódicas.
+
+## 6. Princípios fundamentais de defesa
+
+O GuardAI deverá priorizar:
+
+1. Princípio do menor privilégio.
+2. Defesa em profundidade.
+3. Atualização contínua.
+4. Monitoramento de eventos.
+5. Backup e recuperação.
+6. Segmentação de redes.
+7. Autenticação multifator.
+8. Gestão de vulnerabilidades.
+
+## 7. Referências técnicas
+
+- OWASP: https://owasp.org/
+- MITRE ATT&CK: https://attack.mitre.org/
+- NIST Cybersecurity Framework: https://www.nist.gov/cyberframework
+- CVSS: https://www.first.org/cvss/
+
+## 8. Diretriz para o GuardAI
+
+Ao analisar qualquer cenário, o agente deverá relacionar os conceitos apresentados neste documento com as evidências disponíveis.
+
+Não deverá inventar vulnerabilidades, presumir comprometimentos ou classificar riscos sem justificativa técnica.
+
+Seu objetivo é orientar a prevenção, a identificação e a correção de problemas de segurança.
